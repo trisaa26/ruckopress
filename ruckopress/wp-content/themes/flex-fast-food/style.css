@@ -1,0 +1,171 @@
+/*
+Theme Name: Flex Fast Food
+Author: flextheme
+Author URI: https://www.flextheme.net/
+Theme URI: https://www.flextheme.net/products/flex-fast-food
+Description: The Flex Fast Food and Repair Shop Theme is a purpose-built, responsive solution tailored for non-profit restaurants, fast food outlets, cafes, repair shops, and service centers that want to establish a professional and engaging online presence. It supports e-commerce templates, online store building, and essential features like food delivery and takeaway ordering systems. Specifically designed for food businesses, the theme showcases menu items and offers delivery services, chef specials, combos, seasonal promotions, and the sale of branded food products via WooCommerce. For repair services, it addresses needs such as laptop and smartphone repairs, gadget servicing, and various troubleshooting services, complete with monetizable listings and online booking options. The theme provides fully customizable layouts, intuitive navigation, and pre-built sections for reservations, service descriptions, customer testimonials, and blog posts offering tips related to food or repairs. Additionally, it incorporates promotional banners and marketing campaigns while using Contact Form 7 for capturing leads, handling appointment requests, and managing client inquiries. Thanks to Yoast SEO integration, it enhances search visibility, particularly for local food delivery or takeaway services and repair offerings. Fast loading and optimized for high conversions, this theme suits not only eateries and independent repair centers but also businesses providing governmental service packages or digital products, creating an efficient online shop experience for all users.
+Version: 1.1.9
+Tested up to: 6.9
+Requires PHP: 5.6
+License: GPLv3 or later
+License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
+Template: flex-multi-business
+Text Domain: flex-fast-food
+Tags: blog, food-and-drink, e-commerce, custom-background, custom-logo, custom-menu, featured-images, one-column, two-columns, right-sidebar, left-sidebar, grid-layout, custom-header, flexible-header, footer-widgets, full-width-template, editor-style , theme-options, threaded-comments, translation-ready, rtl-language-support
+
+flex-fast-food is based on Underscores https://underscores.me/, (C) 2012-2022 Automattic, Inc.
+Underscores is distributed under the terms of the GNU GPL v2 or later.
+*/
+
+:root {
+    --primary-theme-color: #DA1818 !important;
+    --secondary-theme-color: #F09B12 !important;
+}
+body{
+	font-family: "Poppins", sans-serif;
+}
+h1,h2,h3,h4,h5,h6{
+	font-family: "Edu NSW ACT Foundation", cursive;
+}
+.header-div {
+    display: flex;
+    gap: 10px;
+}
+.header-two {
+    border-bottom: 1px solid black;
+}
+.header-two,.read-more a,.widget_block .wp-block-search .wp-block-search__button, .page-content .search-form .search-submit, .widget_search .search-form .search-submit,#c-scroll:hover,.footer-one,.pagination .page-numbers:hover, .pagination .current{
+	/* background: var(--primary-theme-color); */
+    background-color: white ;
+}
+.wp-block-calendar .wp-calendar-table tbody tr td#today, .widget_calendar .calendar_wrap .wp-calendar-table tbody tr td#today, .search-form .search-submit,.widget_block .wp-block-tag-cloud a:hover, .widget_tag_cloud .tagcloud a:hover{
+	background-color:  var(--primary-theme-color) !important;
+}
+
+.widget_block .wp-block-search .wp-block-search__button,.main-navigation .menu .children .page_item > a::before, .main-navigation .menu .dropdown-menu .menu-item > a::before,.comments-area .form-submit .submit{
+	background:  var(--primary-theme-color) !important;
+}
+
+.blog-2 .post-meta {
+	background: hsl(221.13deg 100% 50% / 27%) 0% 0%;
+}
+
+.read-more a{
+	outline-color:  var(--primary-theme-color);
+}
+
+.pagination .page-numbers, .pagination .current{
+	border-color:  var(--primary-theme-color);
+}
+
+.comments-area .comment-form-comment textarea:focus, .comments-area .comment-form-comment textarea:hover,.widget_block .wp-block-tag-cloud a:hover, .widget_tag_cloud .tagcloud a:hover{
+	border-color:  var(--primary-theme-color) !important;
+}
+
+.read-more a:hover,a:hover, a:active,#primary-menu .current-menu-item a,h5 a:hover, h6 a:hover,.post-meta li a:hover,.post-tags a:hover{
+	color:  var(--primary-theme-color);
+}
+
+#primary-menu .menu-item:hover .nav-link,.main-navigation .menu .children .page_item:hover>a, .main-navigation .menu .dropdown-menu .menu-item:hover>a{
+	color:  var(--primary-theme-color) !important;
+}
+.sp-100 {
+    padding-top: 0;
+}
+.box-image {
+    display: none;
+}
+.wp-block-button__link {
+    text-decoration: none !important;
+}
+.main-navbar{
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.ac-btn:hover, input[type=submit]:hover, input[type=reset]:hover, input[type=button]:hover, button:hover, .woocommerce a.button:hover, .woocommerce button.button:hover, .woocommerce input.button:hover, .woocommerce input[type=submit].button:hover, .woocommerce #respond input#submit:hover, .woocommerce a.button.alt:hover, .woocommerce button.button.alt:hover, .woocommerce input.button.alt:hover, .woocommerce #respond input#submit.alt:hover, .woocommerce #respond input#submit.disabled, .woocommerce #respond input#submit:disabled, .woocommerce #respond input#submit:disabled[disabled], .woocommerce a.button.disabled, .woocommerce a.button:disabled, .woocommerce a.button:disabled[disabled], .woocommerce button.button.disabled, .woocommerce button.button:disabled, .woocommerce button.button:disabled[disabled], .woocommerce input.button.disabled, .woocommerce input.button:disabled, .woocommerce input.button:disabled[disabled], .woocommerce #respond input#submit.disabled:hover, .woocommerce #respond input#submit:disabled:hover, .woocommerce #respond input#submit:disabled[disabled]:hover, .woocommerce a.button.disabled:hover, .woocommerce a.button:disabled:hover, .woocommerce a.button:disabled[disabled]:hover, .woocommerce button.button.disabled:hover, .woocommerce button.button:disabled:hover, .woocommerce button.button:disabled[disabled]:hover, .woocommerce input.button.disabled:hover, .woocommerce input.button:disabled:hover, .woocommerce input.button:disabled[disabled]:hover, .woocommerce #respond input#submit.alt.disabled, .woocommerce #respond input#submit.alt.disabled:hover, .woocommerce #respond input#submit.alt:disabled, .woocommerce #respond input#submit.alt:disabled:hover, .woocommerce #respond input#submit.alt:disabled[disabled], .woocommerce #respond input#submit.alt:disabled[disabled]:hover, .woocommerce a.button.alt.disabled, .woocommerce a.button.alt.disabled:hover, .woocommerce a.button.alt:disabled, .woocommerce a.button.alt:disabled:hover, .woocommerce a.button.alt:disabled[disabled], .woocommerce a.button.alt:disabled[disabled]:hover, .woocommerce button.button.alt.disabled, .woocommerce button.button.alt.disabled:hover, .woocommerce button.button.alt:disabled, .woocommerce button.button.alt:disabled:hover, .woocommerce button.button.alt:disabled[disabled], .woocommerce button.button.alt:disabled[disabled]:hover, .woocommerce input.button.alt.disabled, .woocommerce input.button.alt.disabled:hover, .woocommerce input.button.alt:disabled, .woocommerce input.button.alt:disabled:hover, .woocommerce input.button.alt:disabled[disabled], .woocommerce input.button.alt:disabled[disabled]:hover {
+    background-color:  var(--primary-theme-color) !important;
+    color: #ffffff;
+}
+#page #primary-menu a.nav-link,
+#page #primary-menu li:hover a.nav-link ,
+#page #primary-menu li{
+	/* color: #fff !important; */
+	color: black !important;
+
+}
+.single-post .comment-list{
+	margin-left: 0px;
+}
+.footer .clearfix {
+    justify-content: center;
+}
+.footer-copyright-column {
+    display: none;
+}
+.footer-copyright a:hover{
+	color: #000;
+}
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1360px !important;
+    }
+}
+@media screen and (max-width: 991px){
+    #page #primary-menu a.nav-link, #page #primary-menu li:hover a.nav-link, #page #primary-menu li {
+        color: #000 !important;
+    }
+}
+.page-header h1,
+.site-main .blog-detail h4,
+#comments .comments-title,
+.post-content a,
+.wp-block-latest-comments__comment-link{
+    word-break: break-word;
+}
+.woocommerce-cart .wc-block-cart-item__image img{
+  padding: 10px;
+}
+.woocommerce-cart .wp-block-woocommerce-cart-order-summary-coupon-form-block.wc-block-components-totals-wrapper{
+  padding: 16px 10px !important;
+}
+.woocommerce nav.woocommerce-pagination ul li span.current {
+    color: #fff !important;
+}
+.woocommerce nav.woocommerce-pagination ul li a{
+    color: #000 !important;
+}
+.blog-2 .post-meta {
+    background: hsl(0deg 100% 50% / 27%) 0% 0%;
+}
+.flex-food-header nav.hfe-dropdown:not(.menu-is-active) {
+    width: auto !important;
+}
+.flex-food-banner {
+    background-image: linear-gradient(270.41deg, #DA1818 0.32%, #981A1A 49.81%, #DA1818 99.63%) !important;
+}
+.product_meta {
+    display: flex;
+    flex-direction: column;
+}
+.product_meta .sku_wrapper {
+    display: none;
+}
+.flex-food-popular-product .ht-product-image img {
+    margin-top: -29% !important;
+    margin-left: -37% !important;
+}
+.flex-food-pro .ht-product-inner:hover .ht-product-image {
+    color: #DA1818 !important;
+    background-image: url("assets/image/cat-bg-hover.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: top left;
+}
+.sesrch-wislist .elementor-widget-icon .elementor-icon-wrapper{
+    line-height: 12px;
+}
+.foot-top{
+    background-color: #010101;
+}
